@@ -1,2 +1,2 @@
-f# This is a simple Python program
+# This is a simple Python program
 print("Hello, World!")
